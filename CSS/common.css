@@ -1,0 +1,44 @@
+:root {
+
+    --color-main: #e4002b;
+    --color-dark: #1d1d1d;
+    --color-light: #f8f8f8;
+    --color-gray: #777;
+    --color-white: #fff;
+  
+    --inner-width: 1200px;
+    --transition: 0.3s ease;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  ul,
+  ol {
+    list-style: none;
+  }
+  
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  img {
+    display: block;
+    width: 100%;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    color: var(--color-dark);
+    line-height: 1.5;
+  }
+  
+  .inner {
+    max-width: var(--inner-width);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
